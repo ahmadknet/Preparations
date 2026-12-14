@@ -2,6 +2,8 @@
 
 In ASP.NET Core, **Dependency Injection (DI)** is a built-in, first-class citizen used to achieve Inversion of Control (IoC) between classes and their dependencies. It helps you build loosely coupled, easily testable, and maintainable applications.
 
+Dependency Injection (DI) in ASP.NET Core is a built-in design pattern that passes a class's required objects (dependencies) into it from the outside, rather than having the class create them itself
+
 ---
 
 ## 1. Service Lifetimes (The Big Three)
