@@ -12,6 +12,7 @@ The main challenge is choosing the right settings. If the breaker is too sensiti
 
 
 Short Answer
+
 A circuit breaker stops calling a failing dependency for a while, so requests **fail fast** instead of piling up, exhausting threads and connections, and cascading the failure to other services.
 
 ## States
