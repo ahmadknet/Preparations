@@ -10,14 +10,7 @@ In .NET Core, I would use Polly, or Microsoft.Extensions.Http.Resilience on .NET
 
 The main challenge is choosing the right settings. If the breaker is too sensitive, it blocks healthy traffic. If it is not sensitive enough, it reacts too late. So, I would monitor it and adjust the values based on real traffic.
 
-Useful phrases from this answer
 
-"As a result, …" explains a consequence.
-"Otherwise, …" describes the other possibility.
-"The main challenge is …" introduces a trade-off.
-"Based on real traffic" means using actual data, not guesses.
-
-Practise it aloud in about 90 seconds, and pause after each paragraph. Use "I usually combine it" only if that matches your experience; if not, say "I would combine it".
 
 A circuit breaker stops calling a failing dependency for a while, so requests **fail fast** instead of piling up, exhausting threads and connections, and cascading the failure to other services.
 
