@@ -10,6 +10,9 @@ RabbitMQ is an open-source message broker. It sits between applications and pass
 - **Binding** is the rule that links an exchange to a queue (often with a routing key).
 - **Consumer** receives and processes messages from a queue.
 
+<img width="505" height="382" alt="image" src="https://github.com/user-attachments/assets/0812ba75-3a72-4dc5-8a3f-08401c003480" />
+
+
 ## Exchange Types
 
 | Type | Routing behavior |
