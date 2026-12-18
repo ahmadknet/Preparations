@@ -10,7 +10,7 @@ SOLID is a set of five object-oriented design principles that make code easier t
 
 > A class should have one, and only one, reason to change.
 
-(images/1-srp.svg)
+![SRP](/images/1-srp.svg)
 
 ```csharp
 // Violates SRP: business logic, persistence and notification in one class
